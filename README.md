@@ -1,6 +1,6 @@
 # 💬 WhatsApp Chat Analyzer
 
-https://whatsapp-chat-analyzer.streamlit.app
+https://whatsappchatanalyzer-45oiertqjzfgaypgu6coia.streamlit.app/
 
 ### Analyze, Visualize & Understand Your WhatsApp Conversations
 
